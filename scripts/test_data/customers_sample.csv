@@ -1,0 +1,4 @@
+customer_id,name,email,country,created_at
+101,Aaron,aaron@example.com,US,2024-01-01
+102,Mahesh,mahesh@example.com,IN,2024-01-02
+103,Riya,riya@example.com,UK,2024-01-03

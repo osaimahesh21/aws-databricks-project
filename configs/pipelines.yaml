@@ -1,0 +1,13 @@
+pipelines:
+    customer_pipeline:
+        source: "s3"
+
+        landing_path: "s3://de-lakehouse-dev-us-west-2/landing/customers/"
+        bronze_path: "s3://de-lakehouse-dev-us-west-2/bronze/customers/"
+        silver_path: "s3://de-lakehouse-dev-us-west-2/silver/customers/"
+        gold_path: "s3://de-lakehouse-dev-us-west-2/gold/customer_agg/"
+
+        file_format: "csv"
+        delimiter: ","
+        header: "true"
+        infer_schema: "true"
